@@ -58,7 +58,7 @@
   },
   "Metapod": {
     "EvolvesFrom": "Caterpie",
-    "FromMethod": "Level Up: 10",
+    "FromMethod": "Level Up: 12",
     "EvolvesInto": {
       "Butterfree": "Level Up: 20"
     }
@@ -67,7 +67,7 @@
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Metapod": "Level Up: 10"
+      "Metapod": "Level Up: 12"
     }
   },
   "Butterfree": {
@@ -77,7 +77,7 @@
   },
   "Kakuna": {
     "EvolvesFrom": "Weedle",
-    "FromMethod": "Level Up: 10",
+    "FromMethod": "Level Up: 12",
     "EvolvesInto": {
       "Beedrill": "Level Up: 20"
     }
@@ -86,7 +86,7 @@
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Kakuna": "Level Up: 10"
+      "Kakuna": "Level Up: 12"
     }
   },
   "Beedrill": {
@@ -270,8 +270,8 @@
     "EvolvesFrom": "Oddish",
     "FromMethod": "Level Up: 21",
     "EvolvesInto": {
-      "Vileplume": "Use Item: Leaf Stone",
-      "Bellossom": "Use Item: Sun Stone"
+      "Vileplume": "Use Item: Leaf Stone OR Level Up: 34 (Random)",
+      "Bellossom": "Use Item: Sun Stone OR Level Up: 34 (Random)"
     }
   },
   "Oddish": {
@@ -379,8 +379,8 @@
     "EvolvesFrom": "Poliwag",
     "FromMethod": "Level Up: 25",
     "EvolvesInto": {
-      "Poliwrath": "Use Item: Water Stone",
-      "Politoed": "Use Item: King\u2019s Rock"
+      "Poliwrath": "Use Item: Water Stone OR Level Up: 37 (Random)",
+      "Politoed": "Use Item: King\u2019s Rock OR Level Up: 37 (Random)"
     }
   },
   "Poliwag": {
@@ -404,7 +404,7 @@
     "EvolvesFrom": "Abra",
     "FromMethod": "Level Up: 16",
     "EvolvesInto": {
-      "Alakazam": "Level Up: 38"
+      "Alakazam": "Level Up: 40"
     }
   },
   "Abra": {
@@ -416,7 +416,7 @@
   },
   "Alakazam": {
     "EvolvesFrom": "Kadabra",
-    "FromMethod": "Level Up: 38",
+    "FromMethod": "Level Up: 40",
     "EvolvesInto": {}
   },
   "Machoke": {
@@ -442,7 +442,7 @@
     "EvolvesFrom": "Bellsprout",
     "FromMethod": "Level Up: 21",
     "EvolvesInto": {
-      "Victreebel": "Use Item: Leaf Stone"
+      "Victreebel": "Level Up: 35"
     }
   },
   "Bellsprout": {
@@ -454,7 +454,7 @@
   },
   "Victreebel": {
     "EvolvesFrom": "Weepinbell",
-    "FromMethod": "Use Item: Leaf Stone",
+    "FromMethod": "Level Up: 35",
     "EvolvesInto": {}
   },
   "Tentacruel": {
@@ -490,32 +490,32 @@
   },
   "Rapidash": {
     "EvolvesFrom": "Ponyta",
-    "FromMethod": "Level Up: 35",
+    "FromMethod": "Level Up: 32",
     "EvolvesInto": {}
   },
   "Ponyta": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Rapidash": "Level Up: 35"
+      "Rapidash": "Level Up: 32"
     }
   },
   "Slowbro": {
     "EvolvesFrom": "Slowpoke",
-    "FromMethod": "Level Up: 34",
+    "FromMethod": "Level Up: 34 (Random)",
     "EvolvesInto": {}
   },
   "Slowking": {
     "EvolvesFrom": "Slowpoke",
-    "FromMethod": "Use Item: King\u2019s Rock",
+    "FromMethod": "Level Up: 34 (Random)",
     "EvolvesInto": {}
   },
   "Slowpoke": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Slowbro": "Level Up: 34",
-      "Slowking": "Use Item: King\u2019s Rock"
+      "Slowbro": "Level Up: 34 (Random) OR Use Item: Water Stone",
+      "Slowking": "Level Up: 34 (Random) OR Use Item: King\u2019s Rock"
     }
   },
   "Magneton": {
@@ -544,14 +544,14 @@
   },
   "Dodrio": {
     "EvolvesFrom": "Doduo",
-    "FromMethod": "Level Up: 31",
+    "FromMethod": "Level Up: 29",
     "EvolvesInto": {}
   },
   "Doduo": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Dodrio": "Level Up: 31"
+      "Dodrio": "Level Up: 29"
     }
   },
   "Dewgong": {
@@ -765,7 +765,7 @@
   },
   "Seadra": {
     "EvolvesFrom": "Horsea",
-    "FromMethod": "Level Up: 32",
+    "FromMethod": "Level Up: 28",
     "EvolvesInto": {
       "Kingdra": "Level Up: 48"
     }
@@ -774,7 +774,7 @@
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Seadra": "Level Up: 32"
+      "Seadra": "Level Up: 28"
     }
   },
   "Kingdra": {
@@ -796,14 +796,14 @@
   },
   "Starmie": {
     "EvolvesFrom": "Staryu",
-    "FromMethod": "Level Up: 39",
+    "FromMethod": "Level Up: 33",
     "EvolvesInto": {}
   },
   "Staryu": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Starmie": "Level Up: 39"
+      "Starmie": "Level Up: 33"
     }
   },
   "Mr. Mime": {
@@ -1095,14 +1095,14 @@
   },
   "Furret": {
     "EvolvesFrom": "Sentret",
-    "FromMethod": "Level Up: 20",
+    "FromMethod": "Level Up: 23",
     "EvolvesInto": {}
   },
   "Sentret": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Furret": "Level Up: 20"
+      "Furret": "Level Up: 23"
     }
   },
   "Noctowl": {
@@ -1696,14 +1696,14 @@
   },
   "Silcoon": {
     "EvolvesFrom": "Wurmple",
-    "FromMethod": "Level Up Female: 10",
+    "FromMethod": "Level Up: 12 (Random)",
     "EvolvesInto": {
       "Beautifly": "Level Up: 20"
     }
   },
   "Cascoon": {
     "EvolvesFrom": "Wurmple",
-    "FromMethod": "Level Up: 10 (Male)",
+    "FromMethod": "Level Up: 12 (Random)",
     "EvolvesInto": {
       "Dustox": "Level Up: 20"
     }
@@ -1712,8 +1712,8 @@
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Silcoon": "Level Up Female: 10",
-      "Cascoon": "Level Up: 10 (Male)"
+      "Silcoon": "Level Up: 12 (Random) OR Use Item: Dawn Stone",
+      "Cascoon": "Level Up: 12 (Random) OR Use Item: Dusk Stone"
     }
   },
   "Beautifly": {
@@ -1792,8 +1792,8 @@
     "EvolvesFrom": "Ralts",
     "FromMethod": "Level Up: 20",
     "EvolvesInto": {
-      "Gardevoir": "Level Up Female: 36 OR Used Item (Male): Shiny Stone",
-      "Gallade": "Level Up: 36 (Male) OR Used Item (Female): Dawn Stone"
+      "Gardevoir": "Level Up: 36 (Random) OR Use Item: Shiny Stone",
+      "Gallade": "Level Up: 36 (Random) OR Use Item: Dawn Stone"
     }
   },
   "Ralts": {
@@ -1805,12 +1805,12 @@
   },
   "Gardevoir": {
     "EvolvesFrom": "Kirlia",
-    "FromMethod": "Level Up Female: 36",
+    "FromMethod": "Level Up: 36 (Random)",
     "EvolvesInto": {}
   },
   "Gallade": {
     "EvolvesFrom": "Kirlia",
-    "FromMethod": "Level Up: 36 (Male)",
+    "FromMethod": "Level Up: 36 (Random)",
     "EvolvesInto": {}
   },
   "Masquerain": {
@@ -2111,20 +2111,20 @@
   },
   "Cacturne": {
     "EvolvesFrom": "Cacnea",
-    "FromMethod": "Level Up: 32 (Male)",
+    "FromMethod": "Level Up: 32 (Random)",
     "EvolvesInto": {}
   },
   "Maractus": {
     "EvolvesFrom": "Cacnea",
-    "FromMethod": "Level Up Female: 32",
+    "FromMethod": "Level Up: 32 (Random)",
     "EvolvesInto": {}
   },
   "Cacnea": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Cacturne": "Level Up: 32 (Male) OR Used Item (Female): Dusk Stone",
-      "Maractus": "Level Up Female: 32 OR Used Item (Male): Water Stone"
+      "Cacturne": "Level Up: 32 (Random) OR Used Item (Female): Dusk Stone",
+      "Maractus": "Level Up: 32 (Random) OR Used Item (Male): Water Stone"
     }
   },
   "Altaria": {
@@ -2296,20 +2296,20 @@
   },
   "Glalie": {
     "EvolvesFrom": "Snorunt",
-    "FromMethod": "Level Up: 42 (Male)",
+    "FromMethod": "Level Up: 42 (Random)",
     "EvolvesInto": {}
   },
   "Froslass": {
     "EvolvesFrom": "Snorunt",
-    "FromMethod": "Level Up Female: 42",
+    "FromMethod": "Level Up: 42 (Random)",
     "EvolvesInto": {}
   },
   "Snorunt": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Glalie": "Level Up: 42 (Male) OR Used Item (Female): Dusk Stone",
-      "Froslass": "Level Up Female: 42 OR Used Item (Male): Dawn Stone"
+      "Glalie": "Level Up: 42 (Random) OR Use Item: Dusk Stone",
+      "Froslass": "Level Up: 42 (Random) OR Use Item: Dawn Stone"
     }
   },
   "Sealeo": {
@@ -2333,20 +2333,20 @@
   },
   "Huntail": {
     "EvolvesFrom": "Clamperl",
-    "FromMethod": "Level Up: 30 (Male)",
+    "FromMethod": "Level Up: 32 (Random)",
     "EvolvesInto": {}
   },
   "Gorebyss": {
     "EvolvesFrom": "Clamperl",
-    "FromMethod": "Level Up Female: 30",
+    "FromMethod": "Level Up: 32 (Random)",
     "EvolvesInto": {}
   },
   "Clamperl": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Huntail": "Level Up: 30 (Male) OR Used Item (Female): Deep Sea Tooth",
-      "Gorebyss": "Level Up Female: 30 OR Used Item (Male): Deep Sea Scale"
+      "Huntail": "Level Up: 32 (Random) OR Use Item: Deep Sea Tooth",
+      "Gorebyss": "Level Up: 32 (Random) OR Use Item: Deep Sea Scale"
     }
   },
   "Relicanth": {
@@ -2544,14 +2544,14 @@
   },
   "Kricketune": {
     "EvolvesFrom": "Kricketot",
-    "FromMethod": "Level Up: 19",
+    "FromMethod": "Level Up: 24",
     "EvolvesInto": {}
   },
   "Kricketot": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Kricketune": "Level Up: 19"
+      "Kricketune": "Level Up: 24"
     }
   },
   "Luxio": {
@@ -2642,14 +2642,14 @@
   },
   "Floatzel": {
     "EvolvesFrom": "Buizel",
-    "FromMethod": "Level Up: 26",
+    "FromMethod": "Level Up: 32",
     "EvolvesInto": {}
   },
   "Buizel": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Floatzel": "Level Up: 26"
+      "Floatzel": "Level Up: 32"
     }
   },
   "Cherrim": {
@@ -2874,14 +2874,14 @@
   },
   "Abomasnow": {
     "EvolvesFrom": "Snover",
-    "FromMethod": "Level Up: 40",
+    "FromMethod": "Level Up: 38",
     "EvolvesInto": {}
   },
   "Snover": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Abomasnow": "Level Up: 40"
+      "Abomasnow": "Level Up: 38"
     }
   },
   "Rotom": {
@@ -3638,7 +3638,7 @@
   },
   "Lampent": {
     "EvolvesFrom": "Litwick",
-    "FromMethod": "Level Up: 25",
+    "FromMethod": "Level Up: 28",
     "EvolvesInto": {
       "Chandelure": "Level Up: 45"
     }
@@ -3647,7 +3647,7 @@
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Lampent": "Level Up: 25"
+      "Lampent": "Level Up: 28"
     }
   },
   "Chandelure": {
@@ -3969,7 +3969,7 @@
   },
   "Spewpa": {
     "EvolvesFrom": "Scatterbug",
-    "FromMethod": "Level Up: 10",
+    "FromMethod": "Level Up: 12",
     "EvolvesInto": {
       "Vivillon": "Level Up: 20"
     }
@@ -3978,7 +3978,7 @@
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Spewpa": "Level Up: 10"
+      "Spewpa": "Level Up: 12"
     }
   },
   "Vivillon": {
@@ -4066,7 +4066,7 @@
   },
   "Doublade": {
     "EvolvesFrom": "Honedge",
-    "FromMethod": "Level Up: 35",
+    "FromMethod": "Level Up: 30",
     "EvolvesInto": {
       "Aegislash": "Level Up: 55"
     }
@@ -4075,7 +4075,7 @@
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Doublade": "Level Up: 35"
+      "Doublade": "Level Up: 30"
     }
   },
   "Aegislash": {
@@ -4109,14 +4109,14 @@
   },
   "Malamar": {
     "EvolvesFrom": "Inkay",
-    "FromMethod": "Level Up: 30",
+    "FromMethod": "Level Up: 29",
     "EvolvesInto": {}
   },
   "Inkay": {
     "EvolvesFrom": null,
     "FromMethod": null,
     "EvolvesInto": {
-      "Malamar": "Level Up: 30"
+      "Malamar": "Level Up: 29"
     }
   },
   "Barbaracle": {

@@ -12501,13 +12501,124 @@
     "Notes": "",
     "Trainers": [
       {
+        "TrainerName": "Adelbert",
+        "TrainerID": 65,
+        "TrainerClass": "Elite Trainer",
+        "TrainerClassIndex": 10,
+        "BattleType": "Double",
+        "Route": "Route 22 - Part 2",
+        "EncounterIndex": 0,
+        "Required": "Mandatory",
+        "Notes": "",
+        "IsTagBattle": false,
+        "RewardItem": "",
+        "Pokemon": [
+          {
+            "Name": "Carnivine",
+            "Form": "",
+            "Gender": "",
+            "Level": 87,
+            "Ability": "Poison Heal",
+            "HeldItem": "Toxic Orb",
+            "Nature": "Brave (\u002BAtk / -Spe)",
+            "IVs": 31,
+            "Moves": [
+              "Leaf Blade",
+              "Leech Life",
+              "Knock Off",
+              "Grassy Terrain"
+            ]
+          },
+          {
+            "Name": "Corsola",
+            "Form": "",
+            "Gender": "",
+            "Level": 86,
+            "Ability": "Biodiverse",
+            "HeldItem": "Rindo Berry",
+            "Nature": "Quiet (\u002BSpA / -Spe)",
+            "IVs": 31,
+            "Moves": [
+              "Diamond Storm",
+              "Scald",
+              "Rain Dance",
+              "Camouflage"
+            ]
+          },
+          {
+            "Name": "Bronzong",
+            "Form": "",
+            "Gender": "",
+            "Level": 86,
+            "Ability": "Heatproof",
+            "HeldItem": "Damp Rock",
+            "Nature": "Serious (Neutral)",
+            "IVs": 31,
+            "Moves": [
+              "Heavy Slam",
+              "Zen Headbutt",
+              "Wide Guard",
+              "Rain Dance"
+            ]
+          },
+          {
+            "Name": "Thundurus",
+            "Form": "",
+            "Gender": "",
+            "Level": 87,
+            "Ability": "Cyclone",
+            "HeldItem": "Iapapa Berry",
+            "Nature": "Calm (\u002BSpD / -Atk)",
+            "IVs": 31,
+            "Moves": [
+              "Thunder",
+              "Hurricane",
+              "Dark Pulse",
+              "Rain Dance"
+            ]
+          },
+          {
+            "Name": "Beautifly",
+            "Form": "",
+            "Gender": "",
+            "Level": 85,
+            "Ability": "Competitive",
+            "HeldItem": "Life Orb",
+            "Nature": "Modest (\u002BSpA / -Atk)",
+            "IVs": 31,
+            "Moves": [
+              "Bug Buzz",
+              "Moonblast",
+              "Giga Drain",
+              "Aeroblast"
+            ]
+          },
+          {
+            "Name": "Swampert",
+            "Form": "",
+            "Gender": "",
+            "Level": 88,
+            "Ability": "Dry Skin",
+            "HeldItem": "Blue Orb",
+            "Nature": "Adamant (\u002BAtk / -SpA)",
+            "IVs": 31,
+            "Moves": [
+              "Waterfall",
+              "Crater",
+              "Ice Punch",
+              "Hammer Arm"
+            ]
+          }
+        ]
+      },
+      {
         "TrainerName": "Hilde",
         "TrainerID": 66,
         "TrainerClass": "Ace Trainer",
         "TrainerClassIndex": 9,
         "BattleType": "Single",
         "Route": "Route 22 - Part 2",
-        "EncounterIndex": 0,
+        "EncounterIndex": 1,
         "Required": "Megastone",
         "Notes": "",
         "IsTagBattle": false,
@@ -12530,19 +12641,19 @@
             ]
           },
           {
-            "Name": "Dusclops",
-            "Form": "",
+            "Name": "Sawsbuck",
+            "Form": "Sawsbuck",
             "Gender": "",
-            "Level": 86,
-            "Ability": "Pressure",
-            "HeldItem": "Eviolite",
-            "Nature": "Brave (\u002BAtk / -Spe)",
+            "Level": 85,
+            "Ability": "Sap Sipper",
+            "HeldItem": "Meadow Plate",
+            "Nature": "Jolly (\u002BSpe / -SpA)",
             "IVs": 31,
             "Moves": [
-              "Phantom Force",
-              "Sucker Punch",
-              "Pain Split",
-              "Shadow Sneak"
+              "Wood Hammer",
+              "Mega Kick",
+              "Megahorn",
+              "Wild Charge"
             ]
           },
           {
@@ -12581,10 +12692,10 @@
             "Name": "Honchkrow",
             "Form": "",
             "Gender": "",
-            "Level": 88,
+            "Level": 87,
             "Ability": "Super Luck",
             "HeldItem": "Scope Lens",
-            "Nature": "Bashful (Neutral)",
+            "Nature": "Naughty (\u002BAtk / -SpD)",
             "IVs": 31,
             "Moves": [
               "Dark Pulse",
@@ -12607,117 +12718,6 @@
               "Psychic",
               "Draco Meteor",
               "Calm Mind"
-            ]
-          }
-        ]
-      },
-      {
-        "TrainerName": "Adelbert",
-        "TrainerID": 65,
-        "TrainerClass": "Elite Trainer",
-        "TrainerClassIndex": 10,
-        "BattleType": "Single",
-        "Route": "Route 22 - Part 2",
-        "EncounterIndex": 1,
-        "Required": "Megastone",
-        "Notes": "",
-        "IsTagBattle": false,
-        "RewardItem": "",
-        "Pokemon": [
-          {
-            "Name": "Slowbro",
-            "Form": "",
-            "Gender": "",
-            "Level": 88,
-            "Ability": "Shell Armor",
-            "HeldItem": "Red Orb",
-            "Nature": "Modest (\u002BSpA / -Atk)",
-            "IVs": 31,
-            "Moves": [
-              "Scald",
-              "Psyshock",
-              "Ice Beam",
-              "Flamethrower"
-            ]
-          },
-          {
-            "Name": "Aromatisse",
-            "Form": "",
-            "Gender": "",
-            "Level": 87,
-            "Ability": "Aroma Veil",
-            "HeldItem": "Mental Herb",
-            "Nature": "Sassy (\u002BSpD / -Spe)",
-            "IVs": 31,
-            "Moves": [
-              "Dazzling Gleam",
-              "Sludge Bomb",
-              "Trick Room",
-              "Ally Switch"
-            ]
-          },
-          {
-            "Name": "Gogoat",
-            "Form": "",
-            "Gender": "",
-            "Level": 87,
-            "Ability": "Sap Sipper",
-            "HeldItem": "Big Root",
-            "Nature": "Brave (\u002BAtk / -Spe)",
-            "IVs": 31,
-            "Moves": [
-              "Headlong Rush",
-              "Horn Leech",
-              "Rock Climb",
-              "Grassy Terrain"
-            ]
-          },
-          {
-            "Name": "Carbink",
-            "Form": "",
-            "Gender": "",
-            "Level": 87,
-            "Ability": "Solid Rock",
-            "HeldItem": "Eviolite",
-            "Nature": "Serious (Neutral)",
-            "IVs": 31,
-            "Moves": [
-              "Diamond Storm",
-              "Moonblast",
-              "Trick Room",
-              "Barrier"
-            ]
-          },
-          {
-            "Name": "Marowak",
-            "Form": "",
-            "Gender": "",
-            "Level": 86,
-            "Ability": "Aegis",
-            "HeldItem": "Thick Club",
-            "Nature": "Careful (\u002BSpD / -SpA)",
-            "IVs": 31,
-            "Moves": [
-              "Headlong Rush",
-              "Shadow Punch",
-              "Iron Head",
-              "Protect"
-            ]
-          },
-          {
-            "Name": "Thundurus",
-            "Form": "",
-            "Gender": "",
-            "Level": 86,
-            "Ability": "Prankster",
-            "HeldItem": "Iron Ball",
-            "Nature": "Bold (\u002BDef / -Atk)",
-            "IVs": 31,
-            "Moves": [
-              "Discharge",
-              "Dark Pulse",
-              "Aeroblast",
-              "Fling"
             ]
           }
         ]
@@ -13924,51 +13924,51 @@
             ]
           },
           {
-            "Name": "Cubone",
+            "Name": "Koffing",
             "Form": "",
             "Gender": "",
             "Level": 23,
-            "Ability": "Aegis",
+            "Ability": "Levitate",
             "HeldItem": "Lum Berry",
-            "Nature": "Bashful (Neutral)",
+            "Nature": "Docile (Neutral)",
             "IVs": 31,
             "Moves": [
-              "Bone Rush",
-              "Double Hit",
-              "Curse",
-              "Protect"
+              "Clear Smog",
+              "Smokescreen",
+              "Self-Destruct",
+              "Incinerate"
             ]
           },
           {
-            "Name": "Mienfoo",
+            "Name": "Aipom",
             "Form": "",
             "Gender": "",
             "Level": 23,
-            "Ability": "Inner Focus",
-            "HeldItem": "Black Belt",
-            "Nature": "Calm (\u002BSpD / -Atk)",
+            "Ability": "Technician",
+            "HeldItem": "Silk Scarf",
+            "Nature": "Adamant (\u002BAtk / -SpA)",
             "IVs": 31,
             "Moves": [
-              "Aura Palm",
-              "Secret Power",
-              "Fake Out",
-              "Detect"
+              "Pursuit",
+              "Covet",
+              "Astonish",
+              "Fury Swipes"
             ]
           },
           {
-            "Name": "Misdreavus",
+            "Name": "Murkrow",
             "Form": "",
             "Gender": "",
             "Level": 24,
-            "Ability": "Levitate",
+            "Ability": "Prankster",
             "HeldItem": "Berry Juice",
-            "Nature": "Serious (Neutral)",
+            "Nature": "Naughty (\u002BAtk / -SpD)",
             "IVs": 31,
             "Moves": [
-              "Ominous Wind",
-              "Fairy Wind",
-              "Psybeam",
-              "Confuse Ray"
+              "Swagger",
+              "Feint Attack",
+              "Aerial Ace",
+              "Assurance"
             ]
           }
         ]
@@ -16201,19 +16201,19 @@
             ]
           },
           {
-            "Name": "Wormadam",
+            "Name": "Swanna",
             "Form": "",
             "Gender": "",
             "Level": 79,
-            "Ability": "Overcoat",
+            "Ability": "Torrent",
             "HeldItem": "Petaya Berry",
-            "Nature": "Timid (\u002BSpe / -Atk)",
+            "Nature": "Quiet (\u002BSpA / -Spe)",
             "IVs": 31,
             "Moves": [
-              "Leaf Storm",
-              "Spiky Shield",
-              "Bug Buzz",
-              "Captivate"
+              "Scald",
+              "Aeroblast",
+              "Captivate",
+              "Noble Roar"
             ]
           }
         ]
@@ -16232,64 +16232,64 @@
         "RewardItem": "Gengarite",
         "Pokemon": [
           {
-            "Name": "Talonflame",
+            "Name": "Meowstic",
             "Form": "",
             "Gender": "",
             "Level": 79,
-            "Ability": "Flame Body",
-            "HeldItem": "Shell Bell",
-            "Nature": "Careful (\u002BSpD / -SpA)",
+            "Ability": "Telepathy",
+            "HeldItem": "Sitrus Berry",
+            "Nature": "Jolly (\u002BSpe / -SpA)",
             "IVs": 31,
             "Moves": [
-              "Flare Blitz",
-              "Brave Bird",
-              "Tailwind",
-              "Will-O-Wisp"
-            ]
-          },
-          {
-            "Name": "Mienshao",
-            "Form": "",
-            "Gender": "",
-            "Level": 78,
-            "Ability": "Regenerator",
-            "HeldItem": "Eject Button",
-            "Nature": "Bashful (Neutral)",
-            "IVs": 31,
-            "Moves": [
-              "Fake Out",
-              "Focus Blast",
-              "U-turn",
-              "Psyshock"
-            ]
-          },
-          {
-            "Name": "Umbreon",
-            "Form": "",
-            "Gender": "",
-            "Level": 78,
-            "Ability": "Synchronize",
-            "HeldItem": "Leftovers",
-            "Nature": "Quirky (Neutral)",
-            "IVs": 31,
-            "Moves": [
+              "Future Sight",
               "Foul Play",
-              "Synchronoise",
-              "Moonlight",
+              "Protect",
+              "Imprison"
+            ]
+          },
+          {
+            "Name": "Dugtrio",
+            "Form": "",
+            "Gender": "",
+            "Level": 78,
+            "Ability": "Arena Trap",
+            "HeldItem": "Life Orb",
+            "Nature": "Adamant (\u002BAtk / -SpA)",
+            "IVs": 31,
+            "Moves": [
+              "Earthquake",
+              "Rock Slide",
+              "Stone Edge",
+              "Foul Play"
+            ]
+          },
+          {
+            "Name": "Alomomola",
+            "Form": "",
+            "Gender": "",
+            "Level": 77,
+            "Ability": "Regenerator",
+            "HeldItem": "Leftovers",
+            "Nature": "Sassy (\u002BSpD / -Spe)",
+            "IVs": 31,
+            "Moves": [
+              "Maelstrom",
+              "Play Rough",
+              "Mirror Coat",
               "Helping Hand"
             ]
           },
           {
-            "Name": "Haxorus",
+            "Name": "Magcargo",
             "Form": "",
             "Gender": "",
             "Level": 79,
-            "Ability": "Unnerve",
+            "Ability": "Solid Rock",
             "HeldItem": "Lum Berry",
-            "Nature": "Adamant (\u002BAtk / -SpA)",
+            "Nature": "Serious (Neutral)",
             "IVs": 31,
             "Moves": [
-              "Iron Tail",
+              "Magma Storm",
               "Outrage",
               "Dragon Claw",
               "Close Combat"
@@ -17934,7 +17934,7 @@
             "Gender": "",
             "Level": 95,
             "Ability": "Swift Swim",
-            "HeldItem": "Rindo Berry",
+            "HeldItem": "Shell Bell",
             "Nature": "Naive (\u002BSpe / -SpD)",
             "IVs": 31,
             "Moves": [
@@ -17957,7 +17957,7 @@
               "Draco Meteor",
               "Ice Beam",
               "Surf",
-              "Aeroblast"
+              "Aura Sphere"
             ]
           },
           {
@@ -17965,15 +17965,15 @@
             "Form": "",
             "Gender": "",
             "Level": 96,
-            "Ability": "Torrent",
+            "Ability": "Battle Armor",
             "HeldItem": "Blastoisinite",
             "Nature": "Modest (\u002BSpA / -Atk)",
             "IVs": 31,
             "Moves": [
-              "Water Spout",
+              "Hydro Pump",
               "Flash Cannon",
-              "Aura Sphere",
-              "Dragon Pulse"
+              "Dark Pulse",
+              "Hyper Beam"
             ]
           }
         ]
@@ -20045,83 +20045,83 @@
             ]
           },
           {
-            "Name": "Drapion",
+            "Name": "Crobat",
             "Form": "",
             "Gender": "",
-            "Level": 59,
-            "Ability": "Battle Armor",
-            "HeldItem": "Leftovers",
-            "Nature": "Adamant (\u002BAtk / -SpA)",
+            "Level": 57,
+            "Ability": "Tinted Lens",
+            "HeldItem": "Lum Berry",
+            "Nature": "Hasty (\u002BSpe / -Def)",
             "IVs": 31,
             "Moves": [
-              "Poison Jab",
-              "Knock Off",
-              "Leech Life",
-              "Toxic Spikes"
-            ]
-          },
-          {
-            "Name": "Gliscor",
-            "Form": "",
-            "Gender": "",
-            "Level": 58,
-            "Ability": "Poison Heal",
-            "HeldItem": "Toxic Orb",
-            "Nature": "Impish (\u002BDef / -SpA)",
-            "IVs": 31,
-            "Moves": [
+              "Cross Poison",
               "Wing Attack",
-              "Crater",
-              "Rock Climb",
-              "Spikes"
+              "U-turn",
+              "Tailwind"
             ]
           },
           {
-            "Name": "Sableye",
+            "Name": "Gourgeist",
             "Form": "",
             "Gender": "",
             "Level": 58,
-            "Ability": "Confiscate",
-            "HeldItem": "Sitrus Berry",
-            "Nature": "Brave (\u002BAtk / -Spe)",
+            "Ability": "Flare Boost",
+            "HeldItem": "Flame Orb",
+            "Nature": "Calm (\u002BSpD / -Atk)",
             "IVs": 31,
             "Moves": [
-              "Shadow Punch",
-              "Foul Play",
-              "Fake Out",
+              "Giga Drain",
+              "Hex",
+              "Mystical Fire",
               "Will-O-Wisp"
             ]
           },
           {
-            "Name": "Gastrodon",
-            "Form": "",
-            "Gender": "",
-            "Level": 57,
-            "Ability": "Storm Drain",
-            "HeldItem": "Shell Bell",
-            "Nature": "Sassy (\u002BSpD / -Spe)",
-            "IVs": 31,
-            "Moves": [
-              "Sludge Bomb",
-              "Land\u2019s Wrath",
-              "Brine",
-              "Acid Armor"
-            ]
-          },
-          {
-            "Name": "Manectric",
+            "Name": "Bisharp",
             "Form": "",
             "Gender": "",
             "Level": 59,
-            "Ability": "Intimidate",
-            "HeldItem": "Manectite",
-            "Nature": "Timid (\u002BSpe / -Atk)",
+            "Ability": "Sharpness",
+            "HeldItem": "Muscle Band",
+            "Nature": "Serious (Neutral)",
             "IVs": 31,
             "Moves": [
-              "Flamethrower",
-              "Thunderbolt",
-              "Hyper Voice",
-              "Electrify"
+              "Night Slash",
+              "Psycho Cut",
+              "Sacred Sword",
+              "Slice"
+            ]
+          },
+          {
+            "Name": "Camerupt",
+            "Form": "",
+            "Gender": "",
+            "Level": 58,
+            "Ability": "Solid Rock",
+            "HeldItem": "Passho Berry",
+            "Nature": "Quiet (\u002BSpA / -Spe)",
+            "IVs": 31,
+            "Moves": [
+              "Rock Slide",
+              "Mudslide",
+              "Heat Wave",
+              "Yawn"
+            ]
+          },
+          {
+            "Name": "Glalie",
+            "Form": "",
+            "Gender": "",
+            "Level": 59,
+            "Ability": "Rock Head",
+            "HeldItem": "Blue Orb",
+            "Nature": "Quiet (\u002BSpA / -Spe)",
+            "IVs": 31,
+            "Moves": [
+              "Icicle Crash",
+              "Zen Headbutt",
+              "Stone Edge",
+              "Crunch"
             ]
           }
         ]
@@ -21424,12 +21424,12 @@
             "Level": 80,
             "Ability": "Prankster",
             "HeldItem": "Focus Sash",
-            "Nature": "Adamant (\u002BAtk / -SpA)",
+            "Nature": "Modest (\u002BSpA / -Atk)",
             "IVs": 31,
             "Moves": [
-              "Moonblast",
+              "Dazzling Gleam",
               "Giga Drain",
-              "Fake Tears",
+              "Tailwind",
               "Helping Hand"
             ]
           },
@@ -22592,67 +22592,51 @@
             ]
           },
           {
-            "Name": "Torkoal",
-            "Form": "",
-            "Gender": "",
-            "Level": 75,
-            "Ability": "Drought",
-            "HeldItem": "Heat Rock",
-            "Nature": "Quiet (\u002BSpA / -Spe)",
-            "IVs": 31,
-            "Moves": [
-              "Eruption",
-              "Heat Wave",
-              "Power Gem",
-              "Morning Sun"
-            ]
-          },
-          {
-            "Name": "Sunflora",
+            "Name": "Victreebel",
             "Form": "",
             "Gender": "",
             "Level": 74,
-            "Ability": "Solar Power",
-            "HeldItem": "Life Orb",
-            "Nature": "Bold (\u002BDef / -Atk)",
+            "Ability": "Chlorophyll",
+            "HeldItem": "Wide Lens",
+            "Nature": "Careful (\u002BSpD / -SpA)",
             "IVs": 31,
             "Moves": [
-              "Solar Beam",
-              "Fire Blast",
+              "Power Whip",
+              "Gunk Shot",
+              "Swords Dance",
+              "Sucker Punch"
+            ]
+          },
+          {
+            "Name": "Bellossom",
+            "Form": "",
+            "Gender": "",
+            "Level": 75,
+            "Ability": "Chlorophyll",
+            "HeldItem": "White Herb",
+            "Nature": "Modest (\u002BSpA / -Atk)",
+            "IVs": 31,
+            "Moves": [
+              "Leaf Storm",
+              "Dazzling Gleam",
               "Earth Power",
               "Sunny Day"
             ]
           },
           {
-            "Name": "Charizard",
-            "Form": "",
-            "Gender": "",
-            "Level": 76,
-            "Ability": "Solar Power",
-            "HeldItem": "Flame Plate",
-            "Nature": "Naive (\u002BSpe / -SpD)",
-            "IVs": 31,
-            "Moves": [
-              "Heat Wave",
-              "Aeroblast",
-              "Dragon Pulse",
-              "Rock Slide"
-            ]
-          },
-          {
-            "Name": "Trevenant",
+            "Name": "Espeon",
             "Form": "",
             "Gender": "",
             "Level": 74,
-            "Ability": "Harvest",
-            "HeldItem": "Wiki Berry",
-            "Nature": "Sassy (\u002BSpD / -Spe)",
+            "Ability": "Synchronize",
+            "HeldItem": "Colbur Berry",
+            "Nature": "Timid (\u002BSpe / -Atk)",
             "IVs": 31,
             "Moves": [
-              "Horn Leech",
-              "Phantom Force",
-              "Drain Punch",
-              "Knock Off"
+              "Psyshock",
+              "Mystical Fire",
+              "Helping Hand",
+              "Morning Sun"
             ]
           }
         ]
@@ -22972,67 +22956,51 @@
             ]
           },
           {
-            "Name": "Wailord",
-            "Form": "",
-            "Gender": "",
-            "Level": 75,
-            "Ability": "Drizzle",
-            "HeldItem": "Damp Rock",
-            "Nature": "Modest (\u002BSpA / -Atk)",
-            "IVs": 31,
-            "Moves": [
-              "Water Spout",
-              "Heavy Slam",
-              "Zen Headbutt",
-              "Ice Beam"
-            ]
-          },
-          {
-            "Name": "Heliolisk",
-            "Form": "",
-            "Gender": "",
-            "Level": 76,
-            "Ability": "Dry Skin",
-            "HeldItem": "Wise Glasses",
-            "Nature": "Timid (\u002BSpe / -Atk)",
-            "IVs": 31,
-            "Moves": [
-              "Thunder",
-              "Tri Attack",
-              "Dragon Pulse",
-              "Weather Ball"
-            ]
-          },
-          {
-            "Name": "Mantine",
+            "Name": "Seaking",
             "Form": "",
             "Gender": "",
             "Level": 74,
-            "Ability": "Rain Dish",
-            "HeldItem": "Leftovers",
-            "Nature": "Bold (\u002BDef / -Atk)",
+            "Ability": "Swift Swim",
+            "HeldItem": "Power Herb",
+            "Nature": "Hasty (\u002BSpe / -Def)",
             "IVs": 31,
             "Moves": [
-              "Surf",
-              "Hurricane",
-              "Icy Wind",
-              "Wide Guard"
+              "Hyper Drill",
+              "Skull Bash",
+              "Megahorn",
+              "Knock Off"
             ]
           },
           {
-            "Name": "Escavalier",
+            "Name": "Gorebyss",
+            "Form": "",
+            "Gender": "",
+            "Level": 73,
+            "Ability": "Swift Swim",
+            "HeldItem": "Focus Sash",
+            "Nature": "Bashful (Neutral)",
+            "IVs": 31,
+            "Moves": [
+              "Psychic",
+              "Scald",
+              "Draining Kiss",
+              "Shell Smash"
+            ]
+          },
+          {
+            "Name": "Bronzong",
             "Form": "",
             "Gender": "",
             "Level": 75,
-            "Ability": "Overcoat",
-            "HeldItem": "Zoom Lens",
-            "Nature": "Impish (\u002BDef / -SpA)",
+            "Ability": "Lightning Rod",
+            "HeldItem": "Sitrus Berry",
+            "Nature": "Bold (\u002BDef / -Atk)",
             "IVs": 31,
             "Moves": [
-              "Iron Head",
-              "Megahorn",
-              "Drill Run",
-              "King\u2019s Shield"
+              "Future Sight",
+              "Heavy Slam",
+              "Aura Sphere",
+              "Rain Dance"
             ]
           }
         ]
@@ -23273,67 +23241,51 @@
             ]
           },
           {
-            "Name": "Probopass",
-            "Form": "",
-            "Gender": "",
-            "Level": 75,
-            "Ability": "Sand Stream",
-            "HeldItem": "Smooth Rock",
-            "Nature": "Serious (Neutral)",
-            "IVs": 31,
-            "Moves": [
-              "Diamond Storm",
-              "Flash Cannon",
-              "Thunderbolt",
-              "Protect"
-            ]
-          },
-          {
-            "Name": "Donphan",
+            "Name": "Stoutland",
             "Form": "",
             "Gender": "",
             "Level": 74,
-            "Ability": "Sand Veil",
-            "HeldItem": "Assault Vest",
-            "Nature": "Naughty (\u002BAtk / -SpD)",
+            "Ability": "Sand Rush",
+            "HeldItem": "Rocky Helmet",
+            "Nature": "Jolly (\u002BSpe / -SpA)",
             "IVs": 31,
             "Moves": [
               "Headlong Rush",
-              "Play Rough",
               "Rock Climb",
-              "Ice Shard"
+              "Double-Edge",
+              "Wild Charge"
             ]
           },
           {
-            "Name": "Excadrill",
+            "Name": "Cacturne",
             "Form": "",
             "Gender": "",
             "Level": 75,
             "Ability": "Sand Rush",
-            "HeldItem": "Stone Plate",
-            "Nature": "Relaxed (\u002BDef / -Spe)",
+            "HeldItem": "Expert Belt",
+            "Nature": "Hardy (Neutral)",
             "IVs": 31,
             "Moves": [
-              "Crater",
-              "Rock Slide",
-              "Iron Head",
-              "Swords Dance"
+              "Energy Ball",
+              "Dark Pulse",
+              "Poison Jab",
+              "Spiky Shield"
             ]
           },
           {
-            "Name": "Flygon",
+            "Name": "Gastrodon",
             "Form": "",
             "Gender": "",
-            "Level": 76,
-            "Ability": "Sand Force",
-            "HeldItem": "Life Orb",
-            "Nature": "Naive (\u002BSpe / -SpD)",
+            "Level": 73,
+            "Ability": "Storm Drain",
+            "HeldItem": "Rindo Berry",
+            "Nature": "Relaxed (\u002BDef / -Spe)",
             "IVs": 31,
             "Moves": [
-              "Bug Buzz",
-              "Dragon Pulse",
+              "Scald",
               "Earth Power",
-              "Power Gem"
+              "Ice Beam",
+              "Sandstorm"
             ]
           }
         ]
@@ -24676,7 +24628,7 @@
             "Moves": [
               "Hyper Beam",
               "Thunderbolt",
-              "Recover",
+              "Shadow Ball",
               "Shadow Ball"
             ]
           },
@@ -24697,6 +24649,22 @@
             ]
           },
           {
+            "Name": "Malamar",
+            "Form": "",
+            "Gender": "",
+            "Level": 74,
+            "Ability": "Contrary",
+            "HeldItem": "Tanga Berry",
+            "Nature": "Docile (Neutral)",
+            "IVs": 31,
+            "Moves": [
+              "Psycho Boost",
+              "Superpower",
+              "Foul Play",
+              "Baton Pass"
+            ]
+          },
+          {
             "Name": "Darmanitan",
             "Form": "",
             "Gender": "",
@@ -24706,10 +24674,10 @@
             "Nature": "Mild (\u002BSpA / -Def)",
             "IVs": 31,
             "Moves": [
-              "Aura Sphere",
-              "Flamethrower",
+              "Fire Blast",
               "Psychic",
-              "Will-O-Wisp"
+              "Aura Sphere",
+              "Grass Knot"
             ]
           }
         ]
@@ -27178,22 +27146,6 @@
               "Ice Punch",
               "Curse"
             ]
-          },
-          {
-            "Name": "Gengar",
-            "Form": "",
-            "Gender": "",
-            "Level": 80,
-            "Ability": "Cursed Body",
-            "HeldItem": "Gengarite",
-            "Nature": "Hasty (\u002BSpe / -Def)",
-            "IVs": 31,
-            "Moves": [
-              "Sludge Bomb",
-              "Shadow Ball",
-              "Giga Drain",
-              "Thunderbolt"
-            ]
           }
         ]
       },
@@ -28527,51 +28479,51 @@
         "RewardItem": "",
         "Pokemon": [
           {
+            "Name": "Accelgor",
+            "Form": "",
+            "Gender": "",
+            "Level": 88,
+            "Ability": "Speed Boost",
+            "HeldItem": "Eject Button",
+            "Nature": "Hasty (\u002BSpe / -Def)",
+            "IVs": 31,
+            "Moves": [
+              "Bug Buzz",
+              "Dark Pulse",
+              "Aura Sphere",
+              "Baton Pass"
+            ]
+          },
+          {
             "Name": "Chesnaught",
             "Form": "",
             "Gender": "",
             "Level": 88,
             "Ability": "Rough Skin",
             "HeldItem": "White Herb",
-            "Nature": "Careful (\u002BSpD / -SpA)",
+            "Nature": "Jolly (\u002BSpe / -SpA)",
             "IVs": 31,
             "Moves": [
-              "Shell Smash",
-              "Wood Hammer",
               "Close Combat",
-              "Earthquake"
+              "Horn Leech",
+              "Stone Edge",
+              "Shell Smash"
             ]
           },
           {
-            "Name": "Rhyperior",
-            "Form": "",
-            "Gender": "",
-            "Level": 88,
-            "Ability": "Solid Rock",
-            "HeldItem": "Power Herb",
-            "Nature": "Impish (\u002BDef / -SpA)",
-            "IVs": 31,
-            "Moves": [
-              "Rock Wrecker",
-              "Hyper Drill",
-              "Heat Crash",
-              "Headlong Rush"
-            ]
-          },
-          {
-            "Name": "Hariyama",
+            "Name": "Purugly",
             "Form": "",
             "Gender": "",
             "Level": 89,
-            "Ability": "Thick Fat",
-            "HeldItem": "Lum Berry",
-            "Nature": "Adamant (\u002BAtk / -SpA)",
+            "Ability": "Moxie",
+            "HeldItem": "Choice Band",
+            "Nature": "Serious (Neutral)",
             "IVs": 31,
             "Moves": [
-              "Rock Climb",
-              "Ice Punch",
-              "Fire Punch",
-              "Cross Chop"
+              "Double-Edge",
+              "Crunch",
+              "",
+              ""
             ]
           },
           {
@@ -28579,15 +28531,15 @@
             "Form": "",
             "Gender": "",
             "Level": 89,
-            "Ability": "Justified",
+            "Ability": "Inner Focus",
             "HeldItem": "Shuca Berry",
-            "Nature": "Impish (\u002BDef / -SpA)",
+            "Nature": "Quiet (\u002BSpA / -Spe)",
             "IVs": 31,
             "Moves": [
               "King\u2019s Shield",
-              "Poison Jab",
-              "Close Combat",
-              "Iron Head"
+              "Aura Sphere",
+              "Flash Cannon",
+              "Volt Tackle"
             ]
           }
         ]
@@ -28968,67 +28920,67 @@
         "RewardItem": "",
         "Pokemon": [
           {
-            "Name": "Cresselia",
-            "Form": "",
-            "Gender": "",
-            "Level": 91,
-            "Ability": "Levitate",
-            "HeldItem": "Leftovers",
-            "Nature": "Mild (\u002BSpA / -Def)",
-            "IVs": 31,
-            "Moves": [
-              "Cosmic Power",
-              "Moonblast",
-              "Psychic",
-              "Lunar Dance"
-            ]
-          },
-          {
-            "Name": "Dodrio",
+            "Name": "Carracosta",
             "Form": "",
             "Gender": "",
             "Level": 90,
-            "Ability": "Cyclone",
-            "HeldItem": "Yache Berry",
-            "Nature": "Adamant (\u002BAtk / -SpA)",
+            "Ability": "Solid Rock",
+            "HeldItem": "Enigma Berry",
+            "Nature": "Bashful (Neutral)",
             "IVs": 31,
             "Moves": [
-              "Crater",
-              "Blaze Kick",
-              "Aerial Assault",
-              "Agility"
+              "Waterfall",
+              "Stone Edge",
+              "Withdraw",
+              "Stealth Rock"
             ]
           },
           {
-            "Name": "Leavanny",
+            "Name": "Metagross",
+            "Form": "",
+            "Gender": "",
+            "Level": 90,
+            "Ability": "Demoralize",
+            "HeldItem": "Weakness Policy",
+            "Nature": "Sassy (\u002BSpD / -Spe)",
+            "IVs": 31,
+            "Moves": [
+              "Meteor Mash",
+              "Zen Headbutt",
+              "Thunder Punch",
+              "Earthquake"
+            ]
+          },
+          {
+            "Name": "Vanilluxe",
             "Form": "",
             "Gender": "",
             "Level": 89,
-            "Ability": "Chlorophyll",
-            "HeldItem": "Focus Sash",
-            "Nature": "Serious (Neutral)",
+            "Ability": "Refrigerate",
+            "HeldItem": "Shell Bell",
+            "Nature": "Bold (\u002BDef / -Atk)",
             "IVs": 31,
             "Moves": [
-              "Triple Axel",
-              "Leaf Blade",
-              "X-Scissor",
-              "Swords Dance"
+              "Absolute Zero",
+              "Moonblast",
+              "Power Gem",
+              "Explosion"
             ]
           },
           {
-            "Name": "Aerodactyl",
+            "Name": "Houndoom",
             "Form": "",
             "Gender": "",
-            "Level": 90,
-            "Ability": "Unnerve",
-            "HeldItem": "Aerodactylite",
-            "Nature": "Naughty (\u002BAtk / -SpD)",
+            "Level": 91,
+            "Ability": "Demoralize",
+            "HeldItem": "Houndoominite",
+            "Nature": "Modest (\u002BSpA / -Atk)",
             "IVs": 31,
             "Moves": [
-              "Iron Head",
-              "Rock Slide",
-              "Wing Attack",
-              "Crunch"
+              "Fire Blast",
+              "Night Daze",
+              "Sludge Bomb",
+              "Will-O-Wisp"
             ]
           }
         ]
@@ -29146,13 +29098,13 @@
             "Form": "",
             "Gender": "",
             "Level": 91,
-            "Ability": "Sniper",
-            "HeldItem": "Scope Lens",
+            "Ability": "Intimidate",
+            "HeldItem": "Eject Button",
             "Nature": "Adamant (\u002BAtk / -SpA)",
             "IVs": 31,
             "Moves": [
               "Sucker Punch",
-              "X-Scissor",
+              "U-turn",
               "Cross Poison",
               "Sticky Web"
             ]
@@ -29185,24 +29137,24 @@
             "Moves": [
               "Protect",
               "Rest",
-              "Mega Punch",
-              "Drain Punch"
+              "Crush Claw",
+              "Play Rough"
             ]
           },
           {
-            "Name": "Houndoom",
+            "Name": "Sharpedo",
             "Form": "",
             "Gender": "",
             "Level": 91,
-            "Ability": "Demoralize",
-            "HeldItem": "Houndoominite",
-            "Nature": "Hasty (\u002BSpe / -Def)",
+            "Ability": "Speed Boost",
+            "HeldItem": "Blue Orb",
+            "Nature": "Docile (Neutral)",
             "IVs": 31,
             "Moves": [
-              "Fire Blast",
-              "Night Daze",
-              "Sludge Bomb",
-              "Will-O-Wisp"
+              "Crunch",
+              "Waterfall",
+              "Poison Jab",
+              "Ice Fang"
             ]
           }
         ]
@@ -29266,6 +29218,22 @@
               "Power Whip",
               "Poison Jab",
               "Grassy Terrain"
+            ]
+          },
+          {
+            "Name": "Ampharos",
+            "Form": "",
+            "Gender": "",
+            "Level": 89,
+            "Ability": "No Guard",
+            "HeldItem": "Electric Gem",
+            "Nature": "Quiet (\u002BSpA / -Spe)",
+            "IVs": 31,
+            "Moves": [
+              "Thunder",
+              "Focus Blast",
+              "Dragon Pulse",
+              "Thunder Wave"
             ]
           },
           {
@@ -30145,19 +30113,19 @@
             ]
           },
           {
-            "Name": "Dunsparce",
+            "Name": "Sudowoodo",
             "Form": "",
             "Gender": "",
             "Level": 82,
-            "Ability": "Pixilate",
+            "Ability": "Rock Head",
             "HeldItem": "Jaboca Berry",
-            "Nature": "Bashful (Neutral)",
+            "Nature": "Serious (Neutral)",
             "IVs": 31,
             "Moves": [
-              "Hyper Drill",
-              "Dragon Rush",
-              "Drill Run",
-              "Roost"
+              "Wood Hammer",
+              "Head Smash",
+              "Hammer Arm",
+              "Double-Edge"
             ]
           },
           {
@@ -30224,19 +30192,19 @@
             ]
           },
           {
-            "Name": "Relicanth",
+            "Name": "Dusclops",
             "Form": "",
             "Gender": "",
             "Level": 82,
-            "Ability": "Water Absorb",
-            "HeldItem": "Spooky Plate",
-            "Nature": "Brave (\u002BAtk / -Spe)",
+            "Ability": "Cursed Body",
+            "HeldItem": "Eviolite",
+            "Nature": "Serious (Neutral)",
             "IVs": 31,
             "Moves": [
               "Phantom Force",
-              "Stone Edge",
-              "Waterfall",
-              "Zen Headbutt"
+              "Sucker Punch",
+              "Pain Split",
+              "Mean Look"
             ]
           },
           {
